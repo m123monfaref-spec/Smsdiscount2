@@ -25,8 +25,7 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
+        uses: android-actions/setup-android@v4
       - name: Build APK
         run: |
           GRADLE_FILE=$(find project -name gradlew -type f | head -n 1)
